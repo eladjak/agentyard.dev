@@ -48,3 +48,9 @@ See `ideas/000-template.md` for the proposal format.
 ## License
 
 MIT
+
+---
+
+⭐ If you find this useful, please star the repo!
+
+*[README בעברית](README.he.md)*
